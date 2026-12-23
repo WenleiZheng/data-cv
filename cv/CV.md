@@ -14,9 +14,9 @@ BSc (Hons) Applied Mathematics with Economic Statistics, 2020.09 – 2024.06
 - Reduced multi-country model maintenance by consolidating 400+ dbt models on Snowflake into shared staging layers and reusable macros, so the same logic is no longer maintained and run separately per country.
 - Improved pipeline reliability by migrating a daily Airflow ingestion job within a ~20-pipeline codebase and adding dry-run validation that catches data issues before production release.
 - Accelerated delivery of data requests by building an agentic Claude pipeline that automates the ticket-to-delivery workflow (spec → SQL → quality checks → PR), with human-in-the-loop gates.
-- Improved reliability of loss calculations by rebuilding the loss-estimation model on ~40K loans with unified default logic and automated tests, monitored daily via Elementary reports.
+- Built an independent dbt implementation of a loss-estimation (LGD) model with unified default logic and automated tests, proposed as an alternative to the version under review.
 - Delivered production Metabase dashboards giving Risk & Compliance teams audit-ready visibility into risk activities and geographical credit exposure across markets.
-- Eliminated manual formatting errors in regulatory submissions with a typed Python generator for fixed-width files, backed by 60+ unit tests and an independent field-level validator.
+- Built a typed Python generator and an independent field-level validator for regulatory fixed-width test files, backed by 60+ unit tests.
 
 **PartnerRe Ltd.** (global reinsurance company) — Paris · Data Scientist Intern, 2025.03 – 2025.09
 - Supported large-scale actuarial valuation by analyzing and aggregating life insurance portfolio data under multiple economic scenarios.
